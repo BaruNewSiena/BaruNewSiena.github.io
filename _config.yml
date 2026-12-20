@@ -1,0 +1,5 @@
+title: BaruNewSiena
+ description: Personal site for BaruNewSiena
+url: https://barunewsiena.github.io
+baseurl: ""
+markdown: kramdown
